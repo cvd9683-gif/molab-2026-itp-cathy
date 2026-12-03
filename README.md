@@ -17,13 +17,13 @@ My class wiki page: [05‐Cathy-Doss](https://github.com/molab-itp/content-2026-
 | [Week09](./Week09) | [Final project proposal draft](./Week09/proposal.md) (Date Dice + other ideas) + [`MakeItSo`](./Week09/MakeItSo) (Firebase tutorial: reminders synced with Cloud Firestore) + [wiki](./Week09/wiki.md) |
 | [Week10](./Week10) | [Final project proposal + week-by-week plan](./Week10/README.md): Date Dice + [wiki](./Week10/wiki.md) |
 | [Week11](./Week11) | [Derby for iPhone](./Week11/README.md) — final project pivot (catch-up) + [wiki](./Week11/wiki.md) |
-| [Week12](./Week12) | [Derby for iPhone first mockup](./Week12/README.md) + [interactive presentation demo](./Week12/demo/index.html) + [wiki](./Week12/wiki.md) |
+| [Week12](./Week12) | [Derby for iPhone first mockup](./Week12/README.md) (run in Xcode) + [wiki](./Week12/wiki.md) |
 
 [AI prompt log](./AI-PROMPTS.md) — prompts used for Weeks 07–12, plus the course-planning chat.
 
 **Week 11.** This is a catch-up, written Thursday, Dec 3, 2026, after the Nov 12 due date. I'm changing the final project: Weeks 09 and 10 stay as the Date Dice proposal, but the app I'm building now is Derby for iPhone. I'm making Derby for two classes — Derby for Mac in Web Tools for Creative Work (presented Tuesday, Dec 8) and Derby for iPhone in this class (presented Thursday, Dec 10) — so it stays one product, with the iPhone app as a view-only companion to the Mac app. The code is tracked in the Derby repo on branch `claude/vibrant-pasteur-hbap0m`; this repo keeps a thin week folder that links to it.
 
-**Week 12.** This is also a catch-up, written Thursday, Dec 3, 2026, after the Nov 19 due date. I built the first SwiftUI mockup of Derby for iPhone: three screens (Tracks, one track, and a receipt) with made-up sample data, matching the Mac app's horses, silk colors, and fonts. For presenting this week in class, I also made an [interactive web demo](./Week12/demo/index.html) that walks through how the full flow is supposed to work — including pairing and a Your-turn buzz that are not built in the Swift app yet.
+**Week 12.** This is also a catch-up, written Thursday, Dec 3, 2026, after the Nov 19 due date. I built the first SwiftUI mockup of Derby for iPhone: three screens (Tracks, one track, and a receipt) with made-up sample data, matching the Mac app's horses, silk colors, and fonts. For the class demo, I'll open the [Xcode project](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj) and tap through those screens live. How to clone, open, and run it is in the [Week 12 README](./Week12/README.md#how-to-open-and-run-the-live-demo-in-xcode).
 
 ## Midterm checklist
 

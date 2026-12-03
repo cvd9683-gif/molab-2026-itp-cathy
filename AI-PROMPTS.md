@@ -154,8 +154,15 @@ Later the same day, Cathy approved catching up both Week 11 and Week 12 together
 
 - [Week11/README.md](./Week11/README.md) and [Week11/wiki.md](./Week11/wiki.md) — pivot from Date Dice to Derby for iPhone, how the project is tracked, phone vs Mac, and the agreed scope
 - [Week12/README.md](./Week12/README.md) and [Week12/wiki.md](./Week12/wiki.md) — SwiftUI mockup write-up, screenshots, and links to commit [ce30d72](https://github.com/cvd9683-gif/creative-tools/commit/ce30d72)
-- [Week12/demo/index.html](./Week12/demo/index.html) — interactive presentation demo
+- [Week12/README.md](./Week12/README.md) — SwiftUI mockup write-up, screenshots, and how to run the Xcode project as the class demo
 - Updates to this file and the root [README.md](./README.md)
+
+**Follow-up, Thursday, Dec 3, 2026.** Cathy decided against an HTML web demo:
+
+> can we just link the xcode link and how to open it and run it for the demo so i can live show them
+
+**Produced:** Removed `Week12/demo/`. The Week 12 README now links to [`Derby.xcodeproj`](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj) and has steps to clone, open, and run it in Xcode.
+
 
 ## Notes
 

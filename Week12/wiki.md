@@ -2,9 +2,7 @@
 
 ## Links
 
-**Interactive presentation demo:** [`demo/index.html`](./demo/index.html) (open the file in a browser) · [online preview](https://htmlpreview.github.io/?https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week12/demo/index.html)
-
-**Native SwiftUI mockup:** [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) on branch `claude/vibrant-pasteur-hbap0m`, commit [ce30d72](https://github.com/cvd9683-gif/creative-tools/commit/ce30d72). The default `main` branch does not contain `ai-companion/` yet.
+**Live demo (Xcode):** [Derby.xcodeproj](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj) in [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) on branch `claude/vibrant-pasteur-hbap0m`, commit [ce30d72](https://github.com/cvd9683-gif/creative-tools/commit/ce30d72). The default `main` branch does not contain `ai-companion/` yet. How to clone, open, and run it is in [`README.md`](./README.md#how-to-open-and-run-the-live-demo-in-xcode).
 
 **This week's write-up:** [`README.md`](./README.md)
 
@@ -13,7 +11,7 @@ Homework: [Week 12](https://github.com/molab-itp/content-2026-itp/blob/main/week
 ## Progress
 
 - First SwiftUI mockup of **Derby for iPhone**, committed Thursday, Dec 3, 2026, 1:42 PM ET ([ce30d72](https://github.com/cvd9683-gif/creative-tools/commit/ce30d72)): three screens (Tracks, one track, receipt), made-up "gig poster" sample data, view-only. The horse drawing and fonts match the Mac app. Screenshots are in [`screenshots/`](./screenshots).
-- An interactive web demo for presenting this week in class: [`demo/index.html`](./demo/index.html). It walks through the same screens and lets me show pairing, a simulated ntfy "Your turn" buzz, track states, and hidden chat names. Those last pieces are not built in the Swift app yet.
+- For the class demo, I'll open that Xcode project and tap through Tracks → Track Detail → Receipt live. Run steps are in the [Week 12 README](./README.md#how-to-open-and-run-the-live-demo-in-xcode).
 - This write-up is a catch-up, written Thursday, Dec 3, 2026. Week 12 was due Nov 19 and was not turned in then. The mockup itself was also committed on Dec 3, not in November.
 
 ## Problems
@@ -32,6 +30,12 @@ Homework: [Week 12](https://github.com/molab-itp/content-2026-itp/blob/main/week
 
 - **Produced:** This Week 12 folder (SwiftUI mockup write-up, screenshots, and links to the phone repo).
 
-**2. Thursday, Dec 3, 2026.** Cathy approved catching up both Week 11 and Week 12 together and pushing them. She also asked for an interactable presentation demo of how Derby for iPhone works, for presenting Week 12 in class.
+**2. Thursday, Dec 3, 2026.** Cathy approved catching up both Week 11 and Week 12 together and pushing them.
 
-- **Produced:** [`demo/index.html`](./demo/index.html), plus the Week 11 and Week 12 catch-up folders.
+- **Produced:** The Week 11 and Week 12 catch-up folders.
+
+**3. Thursday, Dec 3, 2026.** Tool: **molab assistant**.
+
+- **Prompt:**
+> can we just link the xcode link and how to open it and run it for the demo so i can live show them
+- **Produced:** Removed the HTML web demo. The Week 12 README now links to `Derby.xcodeproj` and has steps to clone, open, and run it in Xcode.

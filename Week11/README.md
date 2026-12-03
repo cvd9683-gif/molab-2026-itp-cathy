@@ -43,7 +43,7 @@ This MoLab repo keeps a thin week folder (this page, plus [wiki notes](./wiki.md
 
 ## Plan from here
 
-- Week 12: first SwiftUI mockup (three screens, made-up data), plus an interactive presentation demo of the flow. See [`Week12`](../Week12).
+- Week 12: first SwiftUI mockup (three screens, made-up data), demoed live from Xcode. See [`Week12`](../Week12).
 - Week 13: pairing, the relay, and the ntfy buzz in the Swift app (planned for Dec 8–9, after the Mac final), plus docs and presentation prep for Dec 10.
 
 Written with AI assistance (Grok Bot, an AI assistant working in my GitHub account), from my request to switch the MoLab final from Date Dice to Derby and to catch up the missed weekly assignments.
