@@ -1,6 +1,6 @@
 # AI-PROMPTS.md
 
-This file logs AI prompts used on Cathy Doss's MoLab work, from this molab bot chat (the chat began Thursday, Nov 5, 2026) through Wednesday, Nov 11, 2026. Cathy's messages are quoted verbatim (typos included). Briefs sent to Codex and Claude were written by the molab assistant from her requests. Times are America/New_York.
+This file logs AI prompts used on Cathy Doss's MoLab work, from this molab bot chat (the chat began Thursday, Nov 5, 2026) through Thursday, Dec 3, 2026. Cathy's messages are quoted verbatim (typos included) when the exact wording was available. Briefs sent to Codex and Claude were written by the molab assistant from her requests. Times are America/New_York.
 
 ## Attribution already in the repo
 
@@ -135,6 +135,27 @@ Quoted verbatim. Tool: molab assistant.
 > my professor wants me to start logging my ai prompts, is there a way to grab those and add them to a section in the wiki?
 
 **Produced:** This AI prompt log.
+
+
+---
+
+## Weeks 11 and 12 — Derby for iPhone catch-up
+
+**Date:** Thursday, Dec 3, 2026.  
+**Tool:** molab assistant.
+
+**Cathy's request (verbatim):**
+
+> basically for this class were dropping date dice and doing derby as an app instead here is the link https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone but for this class specifically how shoudl we strucutre it to redo the assignemnts for each week since what weve missed (the last week we turned in shouldve been week 12) can u help me catch yp and start with week 12's repo. i find this complicated bc im working on this project for 2 classes and this class has a realyl clear way of doing assignment by week so wahts the most smooth way to do this posisbke. also do u know the context of switching to derby mobile app if not catch up with @Finals PM (agent id: 1bda3753-a2c8-47a2-91d7-0c67796c77a7) to get the context and @Claude + Codex Connector (agent id: e0f5bfb7-ad42-4bd2-b932-c7de2dcfda4a) can ask my claude agents who are working on the project to tell u about progess and things liek that and functionality and how the app on phone will work rather than desktop
+
+Later the same day, Cathy approved catching up both Week 11 and Week 12 together and pushing them. She also asked for an interactable presentation demo of how Derby for iPhone works, for presenting Week 12 in class. The exact wording of that demo request was not kept as a verbatim quote, so it is not invented here.
+
+**Produced:**
+
+- [Week11/README.md](./Week11/README.md) and [Week11/wiki.md](./Week11/wiki.md) — pivot from Date Dice to Derby for iPhone, how the project is tracked, phone vs Mac, and the agreed scope
+- [Week12/README.md](./Week12/README.md) and [Week12/wiki.md](./Week12/wiki.md) — SwiftUI mockup write-up, screenshots, and links to commit [ce30d72](https://github.com/cvd9683-gif/creative-tools/commit/ce30d72)
+- [Week12/demo/index.html](./Week12/demo/index.html) — interactive presentation demo
+- Updates to this file and the root [README.md](./README.md)
 
 ## Notes
 
