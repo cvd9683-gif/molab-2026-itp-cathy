@@ -1,6 +1,6 @@
 # AI-PROMPTS.md
 
-This file logs AI prompts used on Cathy Doss's MoLab work, from this molab bot chat (the chat began Thursday, Nov 5, 2026) through Thursday, Dec 3, 2026. Cathy's messages are quoted verbatim (typos included) when the exact wording was available. Briefs sent to Codex and Claude were written by the molab assistant from her requests. Times are America/New_York.
+This file logs AI prompts used on Cathy Doss's MoLab work, from this molab bot chat (the chat began Thursday, Nov 5, 2026) through Thursday, Dec 10, 2026. Cathy's messages are quoted verbatim (typos included) when the exact wording was available. Briefs sent to Codex and Claude were written by the molab assistant from her requests. Times are America/New_York.
 
 ## Attribution already in the repo
 
@@ -162,6 +162,28 @@ Later the same day, Cathy approved catching up both Week 11 and Week 12 together
 > can we just link the xcode link and how to open it and run it for the demo so i can live show them
 
 **Produced:** Removed `Week12/demo/`. The Week 12 README now links to [`Derby.xcodeproj`](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj) and has steps to clone, open, and run it in Xcode.
+
+
+---
+
+## Weeks 13 and 14 — Derby for iPhone, live app and final presentation
+
+**Date:** Wednesday, Dec 9 – Thursday, Dec 10, 2026.  
+**Tool:** Claude Code, in the "Derby mobile app" chat, working in the Derby repo (branch `claude/focused-ptolemy-a4ognq`).
+
+Cathy's exact prompts from that chat are not quoted here. That transcript can only be opened from her own device, and this log was written from a different session. What it made is summarized from its commits and published pages:
+
+- A page with three phone layouts side by side (moving ground, home stretch, one big horse per page), which led to the home stretch on top with swipe cards underneath
+- "How Derby for iPhone works," a study guide with the route from chat to Mac to relay to iPhone, code excerpts, lines to say aloud, and Q&A prep
+- The final deck and spoken script, [84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0), and a fix so slide text stays dark in dark mode, [03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1)
+
+The live app work itself (relay, pairing, ntfy buzz, signed keys) was committed Dec 3–4 on `claude/vibrant-pasteur-hbap0m`; see [Week13/README.md](./Week13/README.md#what-i-built-in-order).
+
+**Follow-up, Thursday, Dec 10, 2026.** Tool: Claude Code, in this repo.
+
+> Include the Derby app in like the process and how we did that from this chat called Derby mobile app. Are you able to see what's in that and then properly upload it to the GitHub for mobile app development? But then can you also tell me if there's any other tweaks that I'm missing?
+
+**Produced:** [Week13](./Week13/README.md) and [Week13/wiki.md](./Week13/wiki.md), [Week14](./Week14/README.md), and updates to the root [README.md](./README.md) and this file.
 
 
 ## Notes

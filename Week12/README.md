@@ -70,7 +70,7 @@ Screenshots from that mockup:
 
 ## What's not built yet
 
-These are planned for Week 13 / Dec 8–9, ahead of the Dec 10 presentation:
+These were planned for Week 13. Pairing, the relay, and the ntfy buzz were built on Dec 3–4; see [Week 13](../Week13/README.md). The list below is how it stood in Week 12:
 
 - Pairing (type the code the Mac shows)
 - Live networking / the relay (so the phone shows real tracks away from the Mac; the relay should never send chat text)
