@@ -6,7 +6,9 @@ In Week 12 the app was a mockup with made-up data. This week it became a real ap
 
 ## Where the code lives
 
-As in Weeks 11 and 12, the code is not copied here. It lives in the Derby repo:
+**The final iPhone app is copied into this repo: [`Week13/DerbyPhone`](./DerbyPhone)** (open `DerbyPhone/Derby.xcodeproj`). It's the version on my phone.
+
+The rest of Derby (the Mac app, the relay, the deck) lives in the Derby repo:
 
 | What | Branch | Link |
 | --- | --- | --- |
@@ -15,7 +17,7 @@ As in Weeks 11 and 12, the code is not copied here. It lives in the Derby repo:
 | Mac side of the relay | `claude/vibrant-pasteur-hbap0m` | [hub/relay.mjs](https://github.com/cvd9683-gif/creative-tools/blob/claude/vibrant-pasteur-hbap0m/ai-companion/hub/relay.mjs) |
 | Final deck + script | `claude/focused-ptolemy-a4ognq` | [derby/phone.html](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone.html), [derby/phone-script.md](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone-script.md) |
 
-The default `main` branch has neither the phone app nor the deck yet.
+The Derby repo's `main` branch has neither the phone app nor the deck yet, so this repo keeps its own copy of the app.
 
 ## What I built, in order
 
@@ -50,6 +52,8 @@ Your phone never talks to your AI chats. It watches a copy of the race that your
 **The phone is a window, not a remote.** Allow, Deny, and End stay on the Mac, on purpose.
 
 ## My process (Wed Dec 9, the night before the presentation)
+
+**With pictures of every step, and the Derby for Mac decisions it grew out of: [`PROCESS.md`](./PROCESS.md).**
 
 All of this happened in one Claude Code chat, "Derby mobile app." Times are New York time. My messages are quoted exactly, typos included.
 
@@ -141,7 +145,8 @@ All of this happened in one Claude Code chat, "Derby mobile app." Times are New 
 - Pairing: hit the empty-address error, opened the relay in my browser (it answered), hit "can't reach" and a dead code, then paired successfully. ✅
 - Looked at the oval and rejected it.
 - Compared the layout mockups on my laptop and chose the mix.
-- Not tested yet: the ntfy buzz on my phone, and the mix layout on my phone (swipes, taps, haptics).
+- Installed the mix layout on my phone. It shows up there. ✅
+- Not tested yet: the ntfy buzz on my phone.
 
 ## How another person can build and test it
 
@@ -150,11 +155,11 @@ You need a Mac with Xcode (iOS 17+ target). No Apple developer account is needed
 1. Get the code and open the project:
 
    ```bash
-   git clone -b claude/derby-phone-mac --single-branch https://github.com/cvd9683-gif/creative-tools.git
+   git clone https://github.com/cvd9683-gif/molab-2026-itp-cathy.git
    ```
 
    ```bash
-   open creative-tools/ai-companion/phone/Derby.xcodeproj
+   open molab-2026-itp-cathy/Week13/DerbyPhone/Derby.xcodeproj
    ```
 
 2. **Without Derby for Mac (easiest):** in Xcode, open Product › Scheme › Edit Scheme… › Run › Arguments, add `-demo 1` under "Arguments Passed On Launch", then press **Cmd + R**. The app opens on a made-up session (under a "Made-up data" strip). You can tap any track and the receipt.
@@ -177,7 +182,7 @@ More detail: the [phone README](https://github.com/cvd9683-gif/creative-tools/bl
 
 ## Next steps
 
-1. **Try the mix layout on my phone.** Test the swipes, taps, haptics, and the ntfy buzz.
+1. **Test the ntfy buzz on my phone.** The mix layout is installed and shows up on my phone.
 2. **Real receipts and "hide names" on the phone.** Both were next on the list after testing and are still open.
 3. **Merge into one branch.** The final app is on `claude/derby-phone-mac`, because my Mac's copy and GitHub's had split (only `ai-companion/.gitignore` conflicts). Merge it with `claude/vibrant-pasteur-hbap0m` and the deck branch, then into `main`, so all links point to one place.
 4. **Dynamic Island and Lock Screen** (Live Activities), once there's a paid developer account.
@@ -194,4 +199,4 @@ More detail: the [phone README](https://github.com/cvd9683-gif/creative-tools/bl
 - Horse drawing and rider sprites: my own, from Derby for Mac's design system (`ai-companion/design/`)
 - Derby for Mac (Web Tools for Creative Work, presented Dec 8): the hub, the sensors, and the design system the phone shares
 
-Written with AI assistance (Claude Code). The process above comes from the "Derby mobile app" chat's own record of it. See [`wiki.md`](./wiki.md) and [`AI-PROMPTS.md`](../AI-PROMPTS.md). This write-up was assembled in a Linux environment without Xcode, so the Swift app was not built or run here.
+Written with AI assistance (Claude Code). The process above comes from the "Derby mobile app" chat's own record of it. See [`wiki.md`](./wiki.md) and [`AI-PROMPTS.md`](../AI-PROMPTS.md). The final app was built in Xcode on my Mac, run in the Simulator, and installed on my iPhone.

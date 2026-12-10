@@ -18,7 +18,7 @@ My class wiki page: [05‐Cathy-Doss](https://github.com/molab-itp/content-2026-
 | [Week10](./Week10) | [Final project proposal + week-by-week plan](./Week10/README.md): Date Dice + [wiki](./Week10/wiki.md) |
 | [Week11](./Week11) | [Derby for iPhone](./Week11/README.md) — final project pivot (catch-up) + [wiki](./Week11/wiki.md) |
 | [Week12](./Week12) | [Derby for iPhone first mockup](./Week12/README.md) (run in Xcode) + [wiki](./Week12/wiki.md) |
-| [Week13](./Week13) | [Derby for iPhone, live](./Week13/README.md): pairing, relay, ntfy buzz, three layouts tested, how to build and test, lessons learned, sources + [wiki](./Week13/wiki.md) |
+| [Week13](./Week13) | [Derby for iPhone, live](./Week13/README.md): the app ([`DerbyPhone`](./Week13/DerbyPhone), Xcode), pairing, relay, ntfy buzz, [design process with pictures](./Week13/PROCESS.md), how to build and test, lessons learned, sources + [wiki](./Week13/wiki.md) |
 | [Week14](./Week14) | [Final presentation](./Week14/README.md): deck, script, and live demo checklist |
 
 [AI prompt log](./AI-PROMPTS.md) — prompts used for Weeks 07–13, plus the course-planning chat.
