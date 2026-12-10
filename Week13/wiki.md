@@ -4,7 +4,7 @@
 
 **This week's write-up:** [`README.md`](./README.md): how it works, the three layouts, how to build and test it, lessons learned, next steps, and sources.
 
-**Code:** [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) on branch `claude/vibrant-pasteur-hbap0m`. **Deck and script:** [derby/phone.html](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone.html) and [derby/phone-script.md](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone-script.md) on branch `claude/focused-ptolemy-a4ognq`.
+**Code:** [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/derby-phone-mac/ai-companion/phone) on branch `claude/derby-phone-mac` (the final version, commit [77c352e](https://github.com/cvd9683-gif/creative-tools/commit/77c352e)). **Deck and script:** [derby/phone.html](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone.html) and [derby/phone-script.md](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone-script.md) on branch `claude/focused-ptolemy-a4ognq`.
 
 Homework: [Week 13](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/13_workshop.md#homework-week13).
 
@@ -21,14 +21,14 @@ Homework: [Week 13](https://github.com/molab-itp/content-2026-itp/blob/main/week
 ## Problems
 
 - Render's free relay sleeps after about 15 minutes, so pairing seemed to fail at first. It's fixed in the app, but I have to wake the relay before a demo.
-- The new layout (commit `77c352e`) is only on my Mac, not on GitHub yet, and I haven't tried its swipes and haptics on my phone.
+- My Mac's copy of the code and GitHub's had split. The final app is on its own branch for now (`claude/derby-phone-mac`); only `ai-companion/.gitignore` conflicts when merging. I haven't tried the new layout's swipes and haptics on my phone yet.
 - The ntfy buzz was built but not yet tried on my phone (as of the Derby STATUS file).
 - The work is spread across two branches in the Derby repo, and `main` has neither.
 - A free Apple account means reinstalling every 7 days, and no Dynamic Island or real push.
 
 ## Plans
 
-- Push the new layout to GitHub and try it on my phone.
+- Merge the branches; try the new layout on my phone.
 - Real receipts and "hide names" on the phone.
 - Merge the deck branch and the app branch, then merge into `main`.
 - After the class: Live Activities, live receipts on the phone, and TestFlight.
@@ -42,7 +42,7 @@ Homework: [Week 13](https://github.com/molab-itp/content-2026-itp/blob/main/week
 **1. Wed Dec 9 – Thu Dec 10, 2026.** Tool: **Claude Code** ("Derby mobile app" chat, working in the Derby repo).
 
 - My prompts are quoted in order, with times, in the README's [My process](./README.md#my-process-wed-dec-9-the-night-before-the-presentation) section. That chat wrote the record of them for this write-up.
-- **Produced:** end-to-end testing on my phone and pairing fixes; an oval racetrack (dropped); the mix layout in SwiftUI, `HomeView.swift` (commit `77c352e`, on my Mac); a side-by-side page of three phone layouts; a "How Derby for iPhone works" study guide with code excerpts and lines to say aloud; the final deck and script ([84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0)); and a fix so the slide text stays dark in dark mode ([03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1)).
+- **Produced:** end-to-end testing on my phone and pairing fixes; an oval racetrack (dropped); the mix layout in SwiftUI, `HomeView.swift` (commit [77c352e](https://github.com/cvd9683-gif/creative-tools/commit/77c352e)); a side-by-side page of three phone layouts; a "How Derby for iPhone works" study guide with code excerpts and lines to say aloud; the final deck and script ([84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0)); and a fix so the slide text stays dark in dark mode ([03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1)).
 
 **2. Thursday, Dec 10, 2026.** Tool: **Claude Code** (this repo).
 

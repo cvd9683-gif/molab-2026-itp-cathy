@@ -31,6 +31,6 @@ Before class:
 
 During the demo: send Claude Code a short message on the Mac. A horse leaves the gate. When it finishes, its number gets the yellow ring and the phone buzzes. Swipe to its card, then swipe up (or tap) for that chat's details.
 
-The home-stretch layout is in commit `77c352e` on my Mac. Make sure the phone has that build: Run from Xcode on the Mac. If the phone still shows the older list, tap the yellow-bordered card instead of swiping up.
+The home-stretch layout is commit [77c352e](https://github.com/cvd9683-gif/creative-tools/commit/77c352e) on branch `claude/derby-phone-mac`. Make sure the phone has that build: Run from Xcode on the Mac. If the phone still shows the older list, tap the yellow-bordered card instead of swiping up.
 
 If it doesn't connect: "The free server is asleep, it takes a minute." Then switch to the Simulator with `-demo 1`.

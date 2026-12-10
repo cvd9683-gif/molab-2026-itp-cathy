@@ -209,7 +209,7 @@ Cathy's prompts from that chat, in order (Wednesday, Dec 9, New York time), verb
 
 Screenshots sent in between (8:14 PM Xcode trust error, 8:17 PM pairing error, 8:19 PM relay page) are described in the Week 13 process.
 
-**Produced:** pairing fixes; an oval racetrack (dropped); the mix layout, `HomeView.swift`, in commit `77c352e` on Cathy's Mac (not on GitHub yet); the three-layout mockup page; the "How Derby for iPhone works" study guide; the deck and script, [84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0) and [03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1).
+**Produced:** pairing fixes; an oval racetrack (dropped); the mix layout, `HomeView.swift`, in commit [77c352e](https://github.com/cvd9683-gif/creative-tools/commit/77c352e) (branch `claude/derby-phone-mac`); the three-layout mockup page; the "How Derby for iPhone works" study guide; the deck and script, [84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0) and [03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1).
 
 The live app work itself (relay, pairing, ntfy buzz, signed keys) was committed Dec 3–4 on `claude/vibrant-pasteur-hbap0m`; see [Week13/README.md](./Week13/README.md#what-i-built-in-order).
 

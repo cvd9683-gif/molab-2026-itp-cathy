@@ -10,7 +10,7 @@ As in Weeks 11 and 12, the code is not copied here. It lives in the Derby repo:
 
 | What | Branch | Link |
 | --- | --- | --- |
-| iPhone app (SwiftUI) | `claude/vibrant-pasteur-hbap0m` | [ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) |
+| iPhone app (SwiftUI), final version | `claude/derby-phone-mac` | [ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/derby-phone-mac/ai-companion/phone) |
 | Relay (Node) | `claude/vibrant-pasteur-hbap0m` | [ai-companion/relay](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/relay) |
 | Mac side of the relay | `claude/vibrant-pasteur-hbap0m` | [hub/relay.mjs](https://github.com/cvd9683-gif/creative-tools/blob/claude/vibrant-pasteur-hbap0m/ai-companion/hub/relay.mjs) |
 | Final deck + script | `claude/focused-ptolemy-a4ognq` | [derby/phone.html](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone.html), [derby/phone-script.md](https://github.com/cvd9683-gif/creative-tools/blob/claude/focused-ptolemy-a4ognq/derby/phone-script.md) |
@@ -27,7 +27,7 @@ The default `main` branch has neither the phone app nor the deck yet.
 | Fri Dec 4 | [8e4819e](https://github.com/cvd9683-gif/creative-tools/commit/8e4819e) | The relay is ready to go online: signed keys that survive a restart, and a Render setup |
 | Fri Dec 4 | [4fa4ece](https://github.com/cvd9683-gif/creative-tools/commit/4fa4ece) | The finish post matches the design spec |
 | Wed Dec 9 | [08b605f](https://github.com/cvd9683-gif/creative-tools/commit/08b605f) | Picked the app back up; tested end to end on my phone; fixed pairing; tried and dropped an oval racetrack |
-| Wed Dec 9 | `77c352e` (on my Mac, not on GitHub yet) | The chosen layout in SwiftUI (`HomeView.swift`): home stretch on top, swipe cards, swipe up for details, yellow ring, haptics; plus an app icon |
+| Wed Dec 9 | [77c352e](https://github.com/cvd9683-gif/creative-tools/commit/77c352e) | The chosen layout in SwiftUI (`HomeView.swift`): home stretch on top, swipe cards, swipe up for details, yellow ring, haptics; plus an app icon |
 | Wed Dec 9 | [84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0), [03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1) | Final deck and script; slide text locked to daytime colors |
 
 ![Pairing screen](./screenshots/pair.png)
@@ -102,7 +102,7 @@ All of this happened in one Claude Code chat, "Derby mobile app." Times are New 
     **Decision:** my own mix. Layout 2 (the home stretch) is the overview, layout 3 (one big horse) becomes cards you swipe through, and swiping up shows that chat's details.
 
 15. **9:15 PM.** *"Okay, I like the mixed layout. One thing is, like, when the horses are done, I think there should be a yellow ring around their numbers so that we know what to click on as users."*
-    The yellow ring is there **"so that we know what to click on as users"**: the finished horse tells you where to tap. **9:17 PM.** *"So actually do the slides after you do the other parts of the app that need to be built."* Claude built the mix in SwiftUI (`HomeView.swift`): the race on top, swipe cards, swipe up or tap for details, a yellow ring on a your-turn horse's number, haptics, and an app icon. It built and was checked in a Simulator screenshot. It's saved as commit `77c352e` on my Mac.
+    The yellow ring is there **"so that we know what to click on as users"**: the finished horse tells you where to tap. **9:17 PM.** *"So actually do the slides after you do the other parts of the app that need to be built."* Claude built the mix in SwiftUI (`HomeView.swift`): the race on top, swipe cards, swipe up or tap for details, a yellow ring on a your-turn horse's number, haptics, and an app icon. It built and was checked in a Simulator screenshot. It's saved as commit [77c352e](https://github.com/cvd9683-gif/creative-tools/commit/77c352e).
 
 ### Part 3: Explaining it
 
@@ -150,7 +150,7 @@ You need a Mac with Xcode (iOS 17+ target). No Apple developer account is needed
 1. Get the code and open the project:
 
    ```bash
-   git clone -b claude/vibrant-pasteur-hbap0m --single-branch https://github.com/cvd9683-gif/creative-tools.git
+   git clone -b claude/derby-phone-mac --single-branch https://github.com/cvd9683-gif/creative-tools.git
    ```
 
    ```bash
@@ -177,9 +177,9 @@ More detail: the [phone README](https://github.com/cvd9683-gif/creative-tools/bl
 
 ## Next steps
 
-1. **Push the mix layout to GitHub and try it on my phone.** It's in commit `77c352e` on my Mac only. Test the swipes, taps, haptics, and the ntfy buzz on the phone.
+1. **Try the mix layout on my phone.** Test the swipes, taps, haptics, and the ntfy buzz.
 2. **Real receipts and "hide names" on the phone.** Both were next on the list after testing and are still open.
-3. **Merge into one branch.** Bring the deck branch and the app branch together, then into `main`, so all links point to one place.
+3. **Merge into one branch.** The final app is on `claude/derby-phone-mac`, because my Mac's copy and GitHub's had split (only `ai-companion/.gitignore` conflicts). Merge it with `claude/vibrant-pasteur-hbap0m` and the deck branch, then into `main`, so all links point to one place.
 4. **Dynamic Island and Lock Screen** (Live Activities), once there's a paid developer account.
 5. **TestFlight**, so friends can install it without Xcode.
 
