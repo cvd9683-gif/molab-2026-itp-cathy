@@ -29,6 +29,8 @@ Before class:
 4. ntfy is installed on the phone and subscribed. Send yourself one test buzz.
 5. Mirror the phone: QuickTime › File › New Movie Recording › pick the iPhone as the camera.
 
-During the demo: send Claude Code a short message on the Mac. A horse leaves the gate. When it finishes, it moves to the lit post, the card gets the yellow "Your turn," and the phone buzzes. Tap it to open that chat's details.
+During the demo: send Claude Code a short message on the Mac. A horse leaves the gate. When it finishes, its number gets the yellow ring and the phone buzzes. Swipe to its card, then swipe up (or tap) for that chat's details.
+
+The home-stretch layout is in commit `77c352e` on my Mac. Make sure the phone has that build: Run from Xcode on the Mac. If the phone still shows the older list, tap the yellow-bordered card instead of swiping up.
 
 If it doesn't connect: "The free server is asleep, it takes a minute." Then switch to the Simulator with `-demo 1`.

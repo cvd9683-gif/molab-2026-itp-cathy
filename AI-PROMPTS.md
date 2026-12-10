@@ -171,11 +171,45 @@ Later the same day, Cathy approved catching up both Week 11 and Week 12 together
 **Date:** Wednesday, Dec 9 – Thursday, Dec 10, 2026.  
 **Tool:** Claude Code, in the "Derby mobile app" chat, working in the Derby repo (branch `claude/focused-ptolemy-a4ognq`).
 
-Cathy's exact prompts from that chat are not quoted here. That transcript can only be opened from her own device, and this log was written from a different session. What it made is summarized from its commits and published pages:
+Cathy's prompts from that chat, in order (Wednesday, Dec 9, New York time), verbatim. The chat wrote this record for her write-up. What each one led to is in [Week13/README.md › My process](./Week13/README.md#my-process-wed-dec-9-the-night-before-the-presentation).
 
-- A page with three phone layouts side by side (moving ground, home stretch, one big horse per page), which led to the home stretch on top with swipe cards underneath
-- "How Derby for iPhone works," a study guide with the route from chat to Mac to relay to iPhone, code excerpts, lines to say aloud, and Q&A prep
-- The final deck and spoken script, [84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0), and a fix so slide text stays dark in dark mode, [03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1)
+> 9:08 AM: alright lets continue work on the mobile app for derby
+
+> 2:57 PM: why cant u just make it a swift file didnt u do it last time
+
+> 3:38 PM: i want to do 2 how do i do it
+
+> 3:41 PM: 1 tbh go in order
+
+> 8:12 PM: how do i open that file
+
+> 8:16 PM: what command do i use for thenpm run relay on my laptop
+
+> 8:20 PM: Says can't reach Derby relay on reader.com. Is the relay running in this iPhone on the same Wi-Fi? And it is. So.
+
+> 8:32 PM: The code didn't work.
+
+> 8:35 PM: For the sake of the class, should we add more interactivity in the app itself? Also, maybe we make the interface different. We make it look like a racetrack, so it's more alive, and then you can click on each horse around the racetrack. Or we can make it like an assistive touch, like dot thing that also shows up when you're like scrolling on your feed and stuff like that, because that's like mainly like solves the problem of when I'm waiting for my agent to finish, then I just go scroll and I forget that it's doing something. So
+
+> 8:36 PM: Yes, it did. And you can go ahead and build.
+
+> 8:57 PM: The whole track is actually kind of ugly. It just like doesn't look as natural. Doesn't feel like we're traveling as much. So I'm interested in what other layout ideas we can have for mobile, and then we pick one and we just do that. Maybe for now we just make the project like connecting my phone to it, and like in our presentation I want you to help me clearly be able to explain like how the code works, so I can like kind of explain it, like teach me how the code works so I can explain it to the class. And if the other steps that we had to do are not done yet, then we should do it. Also, like I want to know if like connecting it to your laptop only happens once or every time you open the app.
+
+> 9:06 PM: Let me pick the layout first, then you can do the slides. Is there anything left for the iPhone app?
+
+> 9:07 PM: i want to quickly preview them on a mock up on the laptop in mobile size pls
+
+> 9:11 PM: Or like I like a combination of 2 and 3, maybe 2 is like the overall view and 3 is how the list looks, and like I like the fact that you can slide through them like cards and maybe if you swipe up it's like the actual chat information.
+
+> 9:15 PM: Okay, I like the mixed layout. One thing is, like, when the horses are done, I think there should be a yellow ring around their numbers so that we know what to click on as users. So push that. I'll see it on my phone, and then let's make the slides. And the slides should be answering what it is, and then how it started. So, like, as a Mac app, why I decided to make it an app, and then explaining like the different parts of the code, kind of like the study sheet, but like really high level. So most of it can be in my script, and then give me a script, and then I'll have the study guide next to me for questions.
+
+> 9:17 PM: So actually do the slides after you do the other parts of the app that need to be built.
+
+> 10:35 PM: The one thing about the slides is the white text. You can't really read it because of the sky, so maybe make it black. Yeah. And make it, yeah, that's pretty, it's fine.
+
+Screenshots sent in between (8:14 PM Xcode trust error, 8:17 PM pairing error, 8:19 PM relay page) are described in the Week 13 process.
+
+**Produced:** pairing fixes; an oval racetrack (dropped); the mix layout, `HomeView.swift`, in commit `77c352e` on Cathy's Mac (not on GitHub yet); the three-layout mockup page; the "How Derby for iPhone works" study guide; the deck and script, [84028e0](https://github.com/cvd9683-gif/creative-tools/commit/84028e0) and [03e88e1](https://github.com/cvd9683-gif/creative-tools/commit/03e88e1).
 
 The live app work itself (relay, pairing, ntfy buzz, signed keys) was committed Dec 3–4 on `claude/vibrant-pasteur-hbap0m`; see [Week13/README.md](./Week13/README.md#what-i-built-in-order).
 
@@ -184,6 +218,10 @@ The live app work itself (relay, pairing, ntfy buzz, signed keys) was committed 
 > Include the Derby app in like the process and how we did that from this chat called Derby mobile app. Are you able to see what's in that and then properly upload it to the GitHub for mobile app development? But then can you also tell me if there's any other tweaks that I'm missing?
 
 **Produced:** [Week13](./Week13/README.md) and [Week13/wiki.md](./Week13/wiki.md), [Week14](./Week14/README.md), and updates to the root [README.md](./README.md) and this file.
+
+> To ask the Derby live chat for information you might need for documentation. This is when you have our searching for code. It's like listed processes. This is for the final project, so it should be clearly listed out what my thought process was.
+
+**Produced:** A request passed to the "Derby mobile app" chat; its record became the prompts above and the Week 13 process section.
 
 
 ## Notes
